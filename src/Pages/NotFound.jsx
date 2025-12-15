@@ -1,5 +1,5 @@
 export const NotFound = () => {
   return (
-    <div></div>
+    <div> Page not found </div>
   )
 }
