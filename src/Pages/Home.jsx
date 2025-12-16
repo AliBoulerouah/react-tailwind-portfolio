@@ -1,10 +1,11 @@
 import { Star } from "lucide-react"
 import ThemeToggle from "../components/ThemeToggle"
 import { StarBackground } from "../components/StarBackground"
+import { Navbar } from "@/components/Navbar"
 
 export const Home = () => {
   return (
-    <div className="min-h-screen bg-bagruond text-foreground overflew-x-hiden">
+    <div className="min-h-screen bg-background text-foreground overflow-x-hidden">
         {/* Theme Toggle */}
         <ThemeToggle/>
 
@@ -12,6 +13,7 @@ export const Home = () => {
         <StarBackground/>
 
         {/* Nav bar */}
+        <Navbar/>
 
         {/* main content */}
 
