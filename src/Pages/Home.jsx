@@ -3,6 +3,7 @@ import ThemeToggle from "../components/ThemeToggle"
 import { StarBackground } from "../components/StarBackground"
 import { Navbar } from "@/components/Navbar"
 import { HeroSection } from "../components/HeroSection"
+import { AboutSection } from "../components/AboutSection"
 
 export const Home = () => {
   return (
@@ -19,6 +20,7 @@ export const Home = () => {
         {/* main content */}
         <main className="">
           <HeroSection/>
+          <AboutSection/>
         </main>
 
         {/* Footer */}
